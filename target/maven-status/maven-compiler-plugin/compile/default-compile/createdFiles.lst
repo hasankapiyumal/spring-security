@@ -1,0 +1,4 @@
+com\zaviron\springsecurity\controller\HelloController.class
+com\zaviron\springsecurity\controller\StudentController.class
+com\zaviron\springsecurity\SpringsecurityApplication.class
+com\zaviron\springsecurity\controller\Student.class
